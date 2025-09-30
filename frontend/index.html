@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jal Dhara Yojana</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Google Translate API Script -->
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <!-- React and Babel for in-browser JSX/TS transpilation -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .goog-te-gadget-simple {
+            background-color: white !important;
+            border: 1px solid #ccc !important;
+            border-radius: 8px !important;
+            padding: 8px 10px !important;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: all 0.2s ease;
+        }
+        .goog-te-gadget-simple:hover {
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+        }
+        .goog-te-gadget-simple span {
+            color: #0077b6 !important;
+            font-weight: 600 !important;
+        }
+        .ticker p {
+            display: inline-block;
+            padding-left: 100%;
+            animation: ticker 25s linear infinite;
+        }
+        @keyframes ticker {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(0%); }
+        }
+
+        /* Custom Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.6s ease-in-out forwards;
+        }
+        
+        .stagger-children > * {
+            opacity: 0;
+        }
+        .stagger-children-animate > * {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease-in-out forwards;
+        }
+        .stagger-children-animate > *:nth-child(1) { animation-delay: 0.1s; }
+        .stagger-children-animate > *:nth-child(2) { animation-delay: 0.2s; }
+        .stagger-children-animate > *:nth-child(3) { animation-delay: 0.3s; }
+        .stagger-children-animate > *:nth-child(4) { animation-delay: 0.4s; }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-800">
+    <div id="root"></div>
+    <!--
+      The type "text/babel" tells the Babel script to transpile this file.
+      The "data-type" attribute is a hint for Babel on how to handle modules.
+    -->
+    <script type="text/babel" data-type="module" src="/index.tsx"></script>
+</body>
+</html>
